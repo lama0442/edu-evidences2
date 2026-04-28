@@ -17,7 +17,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            background: #0f172a; /* لون غامق عميق */
+            background: #0f172a; 
             overflow: hidden;
             position: relative;
         }

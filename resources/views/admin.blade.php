@@ -151,7 +151,7 @@
             </a>
         @endif
 
-        {{-- في حال لم يرفع المعلم أي شيء --}}
+       
         @if(!$teacher->file_path && !$teacher->link)
             <span class="text-slate-400 text-xs font-bold italic bg-slate-50 px-4 py-2 rounded-xl">
                 <i class="fas fa-minus-circle ml-1"></i> لا توجد مرفقات

@@ -3,7 +3,6 @@
     <div class="antialiased text-slate-200 p-4 md:p-8" style="background: radial-gradient(circle at top right, #1e293b, #0f172a); min-height: 100vh; direction: rtl;">
         
         <div class="max-w-7xl mx-auto">
-            {{-- الهيدر الخاص بك --}}
             <header class="flex flex-col md:flex-row justify-between items-center mb-12 gap-6">
                 <div class="text-right">
                     <h1 class="text-4xl md:text-5xl font-black mb-2 flex items-center gap-4">
@@ -14,7 +13,7 @@
                             لوحة التحكم الإدارية
                         </span>
                     </h1>
-                    <p class="text-slate-400 font-medium mr-16">أهلاً بكِ يا لما في نظام متابعة الشواهد 2026</p>
+                    <p class="text-slate-400 font-medium mr-16">أهلاً بكِ  في نظام متابعة الشواهد 2026</p>
                 </div>
 
                 <div class="flex gap-4">
@@ -25,7 +24,6 @@
                 </div>
             </header>
 
-            {{-- البطاقة الرئيسية (الجدول) --}}
             <div class="bg-white rounded-[2.5rem] shadow-2xl overflow-hidden">
                 <div class="p-8 border-b border-slate-100 flex justify-between items-center bg-slate-50/50">
                     <div class="flex items-center gap-3">
@@ -35,9 +33,7 @@
                 </div>
 
                 <div class="overflow-x-auto">
-                    {{-- ضعي هنا جدول المعلمين (الـ Table) الذي أرسلتيه في الرسالة السابقة --}}
                     <table class="w-full text-right">
-                        {{-- ... محتوى الجدول الخاص بك ... --}}
                     </table>
                 </div>
             </div>

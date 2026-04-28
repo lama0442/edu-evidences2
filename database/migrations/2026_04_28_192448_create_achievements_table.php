@@ -18,9 +18,9 @@ public function up()
         $table->string('subject')->nullable();
         $table->string('rank')->nullable(); 
         $table->string('indicator_title')->nullable(); 
-        $table->json('evidences_data')->nullable(); // لاستقبال الملاحظات والروابط
-        $table->json('strategies')->nullable();     // لاستقبال الاستراتيجيات المختارة
-        $table->json('file_paths')->nullable();     // لمسارات الملفات المرفوعة
+        $table->json('evidences_data')->nullable(); 
+        $table->json('strategies')->nullable();    
+        $table->json('file_paths')->nullable();   
         $table->text('evidence_link')->nullable(); 
         $table->timestamps();
     });

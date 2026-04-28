@@ -110,7 +110,7 @@
     if(!name) { alert("⚠️ يرجى كتابة اسم المعلم أولاً!"); return; }
 
     const formData = new FormData();
-    // تغيير الأسماء هنا لتطابق الكنترولر وقاعدة البيانات
+    
     formData.append('teacher_name', name);
     formData.append('school', document.getElementById('school').value);
     formData.append('subject', document.getElementById('subject').value);
@@ -149,9 +149,8 @@
         btn.disabled = false;
     }
 }
-        }
+        
 
-        // 2. دالة الحفظ الكلي (لإرسال كل المؤشرات دفعة واحدة)
         async function saveToManager(event) {
             if(event) event.preventDefault();
 
@@ -168,7 +167,7 @@
             formData.append('subject', document.getElementById('subject').value);
             formData.append('rank', document.getElementById('rank').value);
 
-            // تجميع كافة الروابط والملفات
+          
             document.querySelectorAll('.file-input').forEach(input => {
                 if(input.files.length > 0) {
                     formData.append(`files[${input.dataset.index}]`, input.files[0]);

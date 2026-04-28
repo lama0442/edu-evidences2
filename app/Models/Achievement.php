@@ -6,17 +6,16 @@ use Illuminate\Database\Eloquent\Model;
 
 class Achievement extends Model
 {
-    // تأكدي أن الإملاء صحيح هنا (بدون كلمة البيانات)
     protected $fillable = [
         'teacher_name', 
         'school', 
         'subject', 
         'rank', 
-        'indicator_title', // أضفت هذا لأنه موجود في الكنترولر
+        'indicator_title',
         'evidences_data', 
         'file_paths', 
         'strategies',
-        'evidence_link'    // أضفت هذا أيضاً
+        'evidence_link'    
     ];
 
     protected $casts = [

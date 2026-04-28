@@ -23,11 +23,9 @@ class TeacherController extends Controller
         $achievement->school       = $request->school;
         $achievement->subject      = $request->subject;
         
-        // استقبال البيانات التي تم تحويلها لـ JSON في الجافاسكريبت
         $achievement->evidences_data = $request->evidences_data; 
         $achievement->strategies     = $request->strategies;
 
-        // معالجة الملفات (إذا كنتِ ترفعين ملفات فعلياً)
         if ($request->hasFile('files')) {
             $paths = [];
             foreach ($request->file('files') as $file) {

@@ -21,14 +21,13 @@ class ManagerController extends Controller
     return view('manager.show', compact('teacher'));
 }
 
-    // دالة الحفظ الموحدة (لحفظ البيانات + الشواهد)
+    
     public function saveTeacherData(Request $request) 
     {
         try {
             $info = $request->input('teacher_info');
             $indicators = $request->input('indicators', []); 
 
-            // الحفظ أو التحديث بناءً على الاسم
             $teacher = Teacher::updateOrCreate(
                 ['name' => $info['name']], 
                 [

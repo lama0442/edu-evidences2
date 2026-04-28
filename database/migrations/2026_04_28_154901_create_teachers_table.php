@@ -16,7 +16,7 @@ public function up()
         $table->string('rank')->nullable();
         $table->integer('years_of_service')->default(0);
         
-        // 👈 أضف هذه السطور إذا كانت ناقصة
+        
         $table->string('phone')->nullable();   
         $table->string('admin')->nullable();   
         $table->string('manager')->nullable(); 

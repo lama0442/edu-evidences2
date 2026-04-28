@@ -75,7 +75,7 @@
                         <i class="fas fa-magic text-indigo-500"></i> الاستراتيجيات المنفذة
                     </h3>
                     <div class="flex flex-wrap gap-2">
-                   {{-- استبدلي السطر 78 بهذا السطر --}}
+                 
 @forelse(is_array($teacher->strategies) ? $teacher->strategies : json_decode($teacher->strategies, true) ?? [] as $strat)
                             <span class="bg-indigo-50 text-indigo-600 px-3 py-1 rounded-lg font-black text-xs border border-indigo-100">
                                 {{ $strat }}
