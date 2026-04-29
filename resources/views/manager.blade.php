@@ -48,11 +48,11 @@
                <tbody class="divide-y divide-slate-50">
     @forelse($teachers as $teacher)
         @php
-            // حساب عدد الملفات المرفوعة كدليل على الإنجاز
+            
             $files = is_array($teacher->file_path) ? $teacher->file_path : json_decode($teacher->file_path, true);
             $doneCount = is_array($files) ? count($files) : 0;
             
-            // إضافة 1 إذا كان هناك رابط خارجي
+          
             if(!empty($teacher->link)) { $doneCount++; }
         @endphp
     <tr class="hover:bg-indigo-50/50 transition-all">

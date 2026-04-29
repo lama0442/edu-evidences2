@@ -8,14 +8,14 @@ use Illuminate\Support\Facades\Log;
 
 class ManagerController extends Controller
 {
-    // عرض لوحة التحكم الرئيسية للمدير
+    
     public function index()
     {
         $teachers = Teacher::all(); 
         return view('admin', compact('teachers'));
     }
 
-    // عرض تفاصيل معلم محدد وشواهده
+    
     public function show($id) {
     $teacher = Teacher::findOrFail($id);
     return view('manager.show', compact('teacher'));
@@ -38,7 +38,6 @@ class ManagerController extends Controller
                     'phone'            => $info['phone'] ?? '',
                     'admin'            => $info['admin'] ?? '',
                     'manager'          => $info['manager'] ?? '',
-                    // تخزين المصفوفة بصيغة JSON
                     'indicators'       => json_encode($indicators) 
                 ]
             );

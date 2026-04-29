@@ -3,7 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
-use App\Models\Achievement; // تأكدي أن الموديل موجود بهذا الاسم
+use App\Models\Achievement; 
 use Illuminate\Support\Facades\Log;
 
 class AchievementController extends Controller

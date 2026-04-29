@@ -120,7 +120,6 @@
     const fileInput = document.querySelector(`.file-input[data-index="${index}"]`);
     const linkInput = document.querySelector(`.link-input[data-index="${index}"]`);
 
-    // هنا السر: استخدمنا file_path و link بدلاً من الأسماء القديمة
     if (fileInput.files.length > 0) formData.append('file_path', fileInput.files[0]);
     if (linkInput.value.trim() !== "") formData.append('link', linkInput.value);
 
